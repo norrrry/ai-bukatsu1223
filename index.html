@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIビジネス研究部 資料集</title>
+<meta name="claude:search" content="AIビジネス研究部の勉強会資料3点をまとめたリンク集のトップページ。セキュリティチェックリスト、Vercelサイト構築ガイド、実践プロンプト集を開け、12のプロンプトへ直接移動できる。紺の見出しと青・緑・紫の大きな色面の構成。ポータル、目次ページ。">
+<style>
+:root{color-scheme:light;--navy:#102940;--mint:#87e4db;--blue:#175394;--green:#006f64;--violet:#654097}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--navy);font:16px/1.75 "Yu Gothic","YuGothic","Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+.in{max-width:1080px;margin:auto;padding:clamp(28px,5vw,56px) clamp(16px,5vw,46px)}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{line-height:1.4;word-break:auto-phrase}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid orange;outline-offset:3px}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--navy);color:#fff}
+header .in{padding-block:clamp(28px,5vw,52px)}
+header small{font-size:14px;font-weight:bold;color:var(--mint)}
+h1{font-size:clamp(30px,6vw,48px);margin:8px 0 10px}
+</style>
+<header><div class="in">
+<small>BNI TRES STELLAS　/　AIビジネス研究部</small>
+<h1>勉強会 資料集</h1>
+<p>経営者のためのチェックリスト、手順書、プロンプト集の3点です。</p>
+</div></header>
+
+<style>
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.docs a{display:flex;flex-direction:column;background:var(--c);color:#fff;text-decoration:none;padding:clamp(22px,3vw,40px) clamp(16px,2.6vw,36px)}
+.docs b{font-size:clamp(52px,8vw,96px);line-height:1;font-family:Arial,sans-serif}
+.docs h2{font-size:clamp(21px,2.4vw,27px);margin:18px 0 10px}
+.docs p{margin-bottom:24px}
+.docs span{margin-top:auto;align-self:start;background:#fff;color:var(--c);font-weight:bold;border-radius:6px;padding:9px 18px}
+.docs a:hover span{text-decoration:underline}
+.docs a:focus-visible{outline-offset:-6px}
+@media(max-width:680px){.docs{grid-template-columns:minmax(0,1fr)}.docs a{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:12px}.docs h2{margin-top:0}.docs b{grid-row:1/4}.docs p{margin-bottom:14px}}
+</style>
+<main>
+<nav class="docs" aria-label="資料">
+<a style="--c:var(--blue)" href="01_経営者向けセキュリティチェックリスト.html"><b>01</b><h2>経営者向けセキュリティチェックリスト</h2><p>入口・内部・出口・監視・復旧の5分野を10問で自己点検。個人で5分。</p><span>点検を始める</span></a>
+<a style="--c:var(--green)" href="02_Vercelサイト構築ガイド.html"><b>02</b><h2>Vercelサイト構築ガイド</h2><p>Claude Code、GitHub、Vercelで、はじめての1ページを作って公開する手順。</p><span>手順を見る</span></a>
+<a style="--c:var(--violet)" href="03_すぐに使える実践プロンプト集.html"><b>03</b><h2>すぐに使える実践プロンプト集</h2><p>紹介・営業からAI社員の設計まで。自社の情報に置き換えて使う12例。</p><span>12例を見る</span></a>
+</nav>
+
+<style>
+.pr h2,.ref h2{font-size:clamp(22px,3vw,28px)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,3vw,40px);margin-top:22px}
+.cols h3{font-size:17px;color:var(--violet);border-bottom:2px solid;padding-bottom:6px}
+.cols li{border-bottom:1px solid #dae2ea}
+.cols li a{display:flex;gap:12px;padding:10px 0;text-decoration:none;min-height:44px}
+.cols li a:hover{text-decoration:underline}
+.cols i{font-style:normal;font-weight:bold;color:var(--violet)}
+@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pr"><div class="in">
+<h2>プロンプトを直接開く</h2>
+<div class="cols" id="prompts"></div>
+</div></section>
+
+<style>
+.ref{background:var(--navy);color:#fff}
+.ref ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin-top:14px}
+.ref li{border-bottom:1px solid #3b5268}
+.ref li a{display:block;padding:12px 0;color:var(--mint)}
+footer{background:var(--navy);color:#fff;font-size:14px}footer .in{padding-top:0}
+@media(max-width:680px){.ref ul{grid-template-columns:minmax(0,1fr)}}
+@media print{header,.ref,footer,.docs a{background:#fff;color:#102940}.ref li a,header small{color:#102940}}
+</style>
+<section class="ref"><div class="in">
+<h2>資料で紹介している公式ページ</h2>
+<ul>
+<li><a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf">IPA 中小企業の情報セキュリティ対策ガイドライン（PDF）</a></li>
+<li><a href="https://vercel.com/legal/terms">Vercel 利用条件</a></li>
+<li><a href="https://vercel.com/pricing">Vercel プランと料金</a></li>
+<li><a href="https://vercel.com/docs/git">Vercel 公式ガイド（Git連携）</a></li>
+<li><a href="https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository">GitHub 公式手順（ファイルの追加）</a></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="in">AIビジネス研究部　｜　加藤典子　　2026年12月版</div></footer>
+<script>
+{
+const file='03_すぐに使える実践プロンプト集.html';
+const groups=[
+ ['紹介と営業',['1to1の準備','紹介のきっかけを見つける','交流会の翌日に送るお礼','商談を次の行動に変える']],
+ ['事業とAI社員',['自社の事業を再設計する','新サービスを小さく試す','AIに任せる最初の仕事を選ぶ','AI社員への業務指示書']],
+ ['サイトと守り',['読書会のサイトを作る','紹介ページの原稿を作る','公開前のページを見直す','セキュリティ点検を行動に移す']]];
+let n=0;
+document.getElementById('prompts').innerHTML=groups.map(([g,l])=>`<div><h3>${g}</h3><ol>${l.map(t=>`<li><a href="${file}#p${++n}"><i>${String(n).padStart(2,'0')}</i>${t}</a></li>`).join('')}</ol></div>`).join('');
+}
+</script>
+</body>
+</html>
